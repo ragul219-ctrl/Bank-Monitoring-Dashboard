@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bank Monitoring Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏦 Bank Monitoring Dashboard</h1>
+
+<div class="cards">
+
+<div class="card deposit">
+<h3>Total Deposits</h3>
+<h2>₹8.5 Cr</h2>
+<p>+12.5%</p>
+</div>
+
+<div class="card loan">
+<h3>Total Loans</h3>
+<h2>₹5.2 Cr</h2>
+<p>+8.2%</p>
+</div>
+
+<div class="card interest">
+<h3>Interest Earned</h3>
+<h2>₹72 Lakh</h2>
+<p>+6.8%</p>
+</div>
+
+<div class="card account">
+<h3>Active Accounts</h3>
+<h2>12,450</h2>
+<p>+15.4%</p>
+</div>
+
+</div>
+
+<div class="filters">
+
+<button onclick="updateData('day')">Day</button>
+
+<button onclick="updateData('week')">Week</button>
+
+<button onclick="updateData('month')">Month</button>
+
+<button onclick="updateData('year')">Year</button>
+
+</div>
+
+<div class="dashboard">
+
+<div class="chart-box">
+<h3>Deposit Monitoring</h3>
+<canvas id="depositChart"></canvas>
+</div>
+
+<div class="chart-box">
+<h3>Account Types</h3>
+<canvas id="accountChart"></canvas>
+</div>
+
+<div class="chart-box">
+<h3>Loan Distribution</h3>
+<canvas id="loanChart"></canvas>
+</div>
+
+<div class="chart-box">
+<h3>Interest Analysis</h3>
+<canvas id="interestChart"></canvas>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
